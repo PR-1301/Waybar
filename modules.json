@@ -39,7 +39,7 @@
 
     // Rofi Application Launcher
     "custom/appmenu": {
-        "format": "Apps",
+        "format": "󰣇",
         "tooltip-format": "Left: Open the application launcher\nRight: Show all keybindings",
         "on-click": "rofi -show drun -replace",
         "on-click-right": "~/.config/ml4w/scripts/keybindings.sh",
@@ -88,13 +88,13 @@
     // CPU
     "cpu": {
         "format": "󰻠  {usage}%",
-        "on-click": "alacritty -e htop"
+        "on-click": "kitty --class floating btop"
     },
 
     // Memory
     "memory": {
         "format": "󰍛 {}% ",
-        "on-click": "alacritty -e htop"
+        "on-click": "kitty --class floating btop"
     },
 
     // Harddisc space used
@@ -180,8 +180,8 @@
 
     // Bluetooth
     "bluetooth": {
-        "format-disabled": "",
-        "format-off": "",
+        "format-disabled": "  off",
+        "format-off": "  off",
         "interval": 30,
         "on-click": "blueman-manager",
         "format-no-controller": ""
